@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+/* ============================================
+   TAILWIND CSS CUSTOM THEME CONFIGURATION
+   ============================================
+   
+   Konfigurasi warna dan theme custom untuk project.
+   Gunakan class seperti: text-main, bg-main-bold, text-base-white, bg-blue-neutral, dll
+*/
+
+@theme {
+    /* ============================================
+        COLOR PALETTE - Custom Brand Colors
+        ============================================ */
+  
+    /* Main Color - Warna utama brand (Orange) */
+    --color-main: #FF8C42;
+    --color-main-bold: #FF7A2F;
+    --color-background: #f9fafb;
+    --color-secondary: #4DA1FF;
+    --color-success: #10b981;
+    --color-warning: #f59e0b;
+    --color-error: #ef4444;
+    --color-info: #4DA1FF;
+    --color-neutral: #6b7280;
+
+    /* ============================================
+        TYPOGRAPHY - Custom Font Families
+        ============================================ */
+    
+    /* Font untuk Header/Heading - Gunakan dengan class: font-header */
+    --font-header: 'Poppins', sans-serif;
+    
+    /* Font untuk Body/Text - Gunakan dengan class: font-body */
+    --font-body: 'Plus Jakarta Sans', sans-serif;
+}
+
+/* ============================================
+   GLOBAL STYLES - Font Defaults
+   ============================================ */
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--color-background);
+}
+
+/* Heading styles dengan font Poppins */
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-header);
+    font-weight: 600;
+}
+
+/* Utility classes untuk font */
+.font-header {
+    font-family: var(--font-header);
+}
+
+.font-body {
+    font-family: var(--font-body);
+}
+
